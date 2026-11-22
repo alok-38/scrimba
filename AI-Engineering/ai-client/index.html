@@ -1,32 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Local AI</title>
+    <title>ai-client</title>
   </head>
-
   <body>
-    <main class="container">
-      <h1>My Local AI 🤖</h1>
-
-      <div id="chat">
-        <p>Hello! I'm your local AI assistant.</p>
-      </div>
-
-      <form id="chat-form">
-        <input
-          id="message"
-          type="text"
-          placeholder="Ask me anything..."
-          autocomplete="off"
-          required
-        />
-
-        <button type="submit">Send</button>
-      </form>
-    </main>
-
+    <div id="app"></div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
